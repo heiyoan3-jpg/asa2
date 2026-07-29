@@ -1,13 +1,17 @@
 package mg.yoan.newasa.endpoint.rest.controller;
 
-import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.http.ResponseEntity;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestMethod;
 import org.springframework.web.bind.annotation.RestController;
 
 @RestController
 public class HomeController {
 
-  @GetMapping("/")
-  public String home() {
-    return "OK";
+  @RequestMapping(
+      value = "/",
+      method = {RequestMethod.GET, RequestMethod.HEAD})
+  public ResponseEntity<String> home() {
+    return ResponseEntity.ok("OK");
   }
 }
