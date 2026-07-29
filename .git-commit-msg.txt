@@ -1,3 +1,0 @@
-import low-remaining-days-alert into poja project
-
-Replace the starter template with the Asa application code and align the Poja repo with the low-remaining-days-alert implementation. Keep deployment credentials local by ignoring .env while updating Casdoor values for the new deployment URL.
